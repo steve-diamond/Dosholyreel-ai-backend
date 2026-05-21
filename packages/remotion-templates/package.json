@@ -1,0 +1,24 @@
+{
+  "name": "@dosholyreel/remotion-templates",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "node -e \"console.log('remotion-templates: source-only, no build needed')\"",
+    "render": "remotion render"
+  },
+  "dependencies": {
+    "remotion": "^4.0.0",
+    "@remotion/bundler": "^4.0.0",
+    "@remotion/renderer": "^4.0.0",
+    "@remotion/player": "^4.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}
